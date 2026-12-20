@@ -1,0 +1,137 @@
+Classe d'objet: Armures
+Rareté: Rare
+ Cape du golem
+Cuirasse maraketh
+--------
+Qualité: +20% (augmented)
+Armure: 244 (augmented)
+--------
+Prérequis : Niveau 20, 34 For
+--------
+Châsses: S 
+--------
+Niveau de l'objet: 18
+--------
+14% d'Augmentation de l'Armure, de l'Évasion et du Bouclier d'énergie (rune)
+--------
+{ Préfixe : « Épineuse » (Palier : 7) — Dégâts, Physique }
+Les Épines ont 2(1-2) à 3(3-4) Dégâts Physiques
+{ Suffixe : « de la Brute » (Palier : 8) — Attribut }
++5(5-8) de Force
+{ Suffixe : « de la Salamandre » (Palier : 7) — Élémentaire, Feu, Résistance }
++11(11-15)% à la Résistance au feu
+{ Suffixe : « du Cryptage » }
+Suffixe profané
+
+Classe d'objet: Épées à une main
+Rareté: Rare
+ Dard vengeur
+Épée courte roussie
+--------
+Dégâts Physiques: 15-28
+Dégâts de feu: 26-43 (fire)
+Chances de Touche critique: 5.65% (augmented)
+Attaques par seconde: 1.45
+--------
+Prérequis : Niveau 22, 20 For, 28 Dex
+--------
+Châsses: S 
+--------
+Niveau de l'objet: 25
+--------
+Ajoute 4 à 6 Dégâts de Feu (rune)
+--------
+{ Modificateur Implicite }
+Les Dégâts de vos Embrasements sont infligés 15(15-25)% plus rapidement
+--------
+Octroie l'Aptitude: Parade
+--------
+{ Fissuré Préfixe : « Embrasé » (Palier : 7) — Dégâts, Élémentaire, Feu, Attaque }
+Ajoute 16(13-19) à 25(21-29) Dégâts de Feu
+{ Préfixe : « Fiable » (Palier : 8) — Attaque }
++34(33-60) au Score de Précision
+{ Préfixe : « Catalysant » (Palier : 6) — Dégâts, Élémentaire, Feu, Froid, Foudre }
+28(19-35)% d'Augmentation des Dégâts Élémentaires avec les Attaques
+{ Suffixe : « du Bagarreur » (Palier : 5) }
+Cause 35(31-40)% d'Augmentation d'Accumulation d'Étourdissement
+{ Suffixe : « of Menace » (Palier : 6) — Attaque, Critique }
+13(10-16)% d'Augmentation des Chances de Touche critique
+{ Suffixe : « de l'Ire » (Palier : 6) — Dégâts, Attaque, Critique }
++11(10-11)% au Bonus de Dégâts Critiques
+--------
+Objet fissuré
+
+Classe d'objet: Pavois
+Rareté: Unique
+Vous ne pouvez pas utiliser cet objet ; ses stats sont ignorées.
+--------
+Fléau des loups
+Pavois peint
+--------
+Chances de Blocage: 26%
+Armure: 33
+--------
+Prérequis : Niveau 6, 11 For
+--------
+Niveau de l'objet: 15
+--------
+Octroie l'Aptitude: Lever de bouclier
+--------
+{ Modificateur d'Objet unique — Vie }
++47(40-60) de Vie maximale
+{ Modificateur d'Objet unique — Attribut }
++14(10-15) de Force
+{ Modificateur d'Objet unique }
++71(60-80) de Seuil d'Étourdissement
+{ Modificateur d'Objet unique }
+Intimide les Ennemis pendant 8 secondes lorsque vous Bloquez
+--------
+L'héritage commun des comtes d'Ogham
+réside dans la ruse et le pouvoir.
+
+Classe d'objet: Bottes
+Rareté: Unique
+Marche de la Légion
+Grèves rêches
+--------
+Armure: 85 (augmented)
+--------
+Niveau de l'objet: 12
+--------
+{ Modificateur d'Objet unique — Armure }
++63(50-70) à l'Armure
+{ Modificateur d'Objet unique }
++64(50-70) de Seuil d'Étourdissement
+{ Modificateur d'Objet unique }
++10% aux chances de Bloquer
+{ Modificateur d'Objet unique — Physique, Attaque }
+-10 Dégâts Physiques subis de la part des Attaques à Projectiles
+{ Modificateur d'Objet unique }
+100% d'Augmentation des chances de Bloquer pendant le Sprint
+{ Modificateur d'Objet unique — Vitesse }
+20% d'Augmentation de Vitesse de déplacement pendant le Sprint
+--------
+Un mur d'acier et de muscles.
+
+Classe d'objet: Bagues
+Rareté: Rare
+ Doigt corrupteur
+Bague de topaze
+--------
+Prérequis : Niveau 20
+--------
+Niveau de l'objet: 28
+--------
+{ Modificateur Implicite — Élémentaire, Foudre, Résistance }
++23(20-30)% à la Résistance à la foudre
+--------
+{ Préfixe : « Focalisé » (Palier : 6) — Attaque }
++76(61-84) au Score de Précision
+{ Préfixe : « Sanguin » (Palier : 6) — Vie }
++39(30-39) de Vie maximale
+{ Préfixe : « Sarcelle » (Palier : 9) — Mana }
++48(35-54) de Mana maximal
+{ Fissuré Suffixe : « du Rémora » (Palier : 1) — Vie, Physique, Attaque }
+Draine 7.76(7-7.9)% des Dégâts Physiques d'Attaque sous forme de Vie
+--------
+Objet fissuré

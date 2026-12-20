@@ -1,0 +1,329 @@
+2026/12/20 00:57:39 ***** LOG FILE OPENING *****
+2026/12/20 00:57:39 1242484 1b5f1d21 [INFO Client 3468] [JOB] Irrecoverable Exception Callback: SET
+2026/12/20 00:57:39 1242546 a1e2f859 [CRIT Client 3468] [SteamdeckSettingsInit] Steam is loaded!
+2026/12/20 00:57:39 1242546 415d9057 [INFO Client 3468] [SteamdeckSettingsInit] Default settings initialization.
+2026/12/20 00:57:39 1242546 415d87da [INFO Client 3468] [SteamdeckSettingsInit] Default UI settings set.
+2026/12/20 00:57:39 1242546 415d9776 [INFO Client 3468] [SteamdeckSettingsInit] reloading config
+2026/12/20 00:57:39 1242546 44e521b9 [INFO Client 3468] [CMD][Unrecognized] --nopatch
+2026/12/20 00:57:39 1242546 98166fc9 [INFO Client 3468] Hardware SHA-256 enabled
+2026/12/20 00:57:39 1242546 a1e49116 [INFO Client 3468] [HTTP2] User agent: PoE poe2_production/tags/1.0.0c Windows x64
+2026/12/20 00:57:39 1242546 a1e490fc [INFO Client 3468] [HTTP2] Using backend: cURL
+2026/12/20 00:57:39 1242546 1b5f1d64 [INFO Client 3468] [JOB] Emulate Platforms: OFF
+2026/12/20 00:57:39 1242546 1b5f1d06 [INFO Client 3468] [JOB] Tight Buffers: ON
+2026/12/20 00:57:39 1242546 84b56f10 [INFO Client 3468] [JOB] Test Many Queues: OFF
+2026/12/20 00:57:39 1242546 1b5f1ce3 [INFO Client 3468] [JOB] Start
+2026/12/20 00:57:39 1242546 84b56b7e [INFO Client 3468] [JOB] HIGH: 6 [6 | 1 | 1]
+2026/12/20 00:57:39 1242546 84b56b7e [INFO Client 3468] [JOB] MEDIUM: 7 [3 | 7 | 6]
+2026/12/20 00:57:39 1242546 84b56b7e [INFO Client 3468] [JOB] LOW: 5 [3 | 4 | 5]
+2026/12/20 00:57:39 1242546 84b56b7e [INFO Client 3468] [JOB] IDLE: 0 [0 | 0 | 0]
+2026/12/20 00:57:39 1242546 1b5f10ac [INFO Client 3468] [JOB] Enable medium thread priority boost = false
+2026/12/20 00:57:39 1242546 aa6e6bc4 [INFO Client 3468] [STORAGE] Mapping bucket count: 8
+2026/12/20 00:57:39 1242546 aa6e6bc6 [INFO Client 3468] [STORAGE] Consolidate: OFF
+2026/12/20 00:57:39 1242546 aa6e6c0e [INFO Client 3468] [STORAGE] Init bundle cache
+2026/12/20 00:57:41 1243750 f6f3c084 [INFO Client 3468] [BUNDLE] Bundle index: Bundles2/_.index.bin
+2026/12/20 00:57:41 1243750 f6f3c083 [INFO Client 3468] [BUNDLE] Found 61160 entries (10.7 MB)
+2026/12/20 00:57:41 1243750 f6f3c082 [INFO Client 3468] [BUNDLE] Found 5027170 slots (95.9 MB)
+2026/12/20 00:57:41 1243750 f6f3c081 [INFO Client 3468] [BUNDLE] Found 109696 directories (1.3 MB)
+2026/12/20 00:57:41 1243750 aa6e6c6e [INFO Client 3468] [STORAGE] Async: ON
+2026/12/20 00:57:41 1243750 2962e3d1 [INFO Client 3468] [RESOURCE] Jobs: ON
+2026/12/20 00:57:41 1243765 bdfe0c38 [INFO Client 3468] [STARTUP] Registration Start
+2026/12/20 00:57:41 1243765 b394ac5c [INFO Client 3468] [ENGINE] Build Revision: 334594
+2026/12/20 00:57:41 1243765 b394ac5d [INFO Client 3468] [ENGINE] Init
+2026/12/20 00:57:41 1243765 b394ac5e [INFO Client 3468] [ENGINE] Current directory: D:/SteamLibrary/steamapps/common/Path of Exile 2
+2026/12/20 00:57:41 1243765 b394ac5f [INFO Client 3468] [ENGINE] Cache directory: C:\Users\Yoan\AppData\Local\Path of Exile 2\
+2026/12/20 00:57:41 1243765 b394ac58 [INFO Client 3468] [ENGINE] Download directory: C:\Users\Yoan\AppData\Local\Path of Exile 2\Download\
+2026/12/20 00:57:41 1243765 b394ac59 [INFO Client 3468] [ENGINE] Settings directory: C:\Users\Yoan\Documents\My Games\Path of Exile 2\
+2026/12/20 00:57:41 1243765 b394a7b6 [INFO Client 3468] [ENGINE] Test Synchronous UI: OFF
+2026/12/20 00:57:41 1243765 b394a7b7 [INFO Client 3468] [ENGINE] Test Synchronous Simulation: OFF
+2026/12/20 00:57:41 1243765 b394a7b3 [INFO Client 3468] [ENGINE] Test Disable Frame Move Jobs: OFF
+2026/12/20 00:57:41 1243765 b394a7b0 [INFO Client 3468] [ENGINE] Test Disable Frame Render Jobs: OFF
+2026/12/20 00:57:41 1243765 26276d00 [INFO Client 3468] [ENGINE] Running Engine version 2.11.0
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache Minimap at C:\Users\Yoan\AppData\Local\Path of Exile 2\Minimap.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache DailyDealCache at C:\Users\Yoan\AppData\Local\Path of Exile 2\DailyDealCache.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache MOTDCache at C:\Users\Yoan\AppData\Local\Path of Exile 2\MOTDCache.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache Countdown at C:\Users\Yoan\AppData\Local\Path of Exile 2\Countdown.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShopImages at C:\Users\Yoan\AppData\Local\Path of Exile 2\ShopImages.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache PaymentPackage at C:\Users\Yoan\AppData\Local\Path of Exile 2\PaymentPackage.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache SupporterPackSet at C:\Users\Yoan\AppData\Local\Path of Exile 2\SupporterPackSet.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache VideoCache at C:\Users\Yoan\AppData\Local\Path of Exile 2\VideoCache.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache Pipelines at C:\Users\Yoan\AppData\Local\Path of Exile 2\Pipelines.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache Shaders at C:\Users\Yoan\AppData\Local\Path of Exile 2\Shaders.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShaderCacheNull at C:\Users\Yoan\AppData\Local\Path of Exile 2\ShaderCacheNull.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShaderCacheD3D11 at C:\Users\Yoan\AppData\Local\Path of Exile 2\ShaderCacheD3D11.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShaderCacheD3D12 at C:\Users\Yoan\AppData\Local\Path of Exile 2\ShaderCacheD3D12.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShaderCacheD3D12_X at C:\Users\Yoan\AppData\Local\Path of Exile 2\ShaderCacheD3D12_X.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShaderCacheD3D12_XS at C:\Users\Yoan\AppData\Local\Path of Exile 2\ShaderCacheD3D12_XS.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShaderCacheGMNX at C:\Users\Yoan\AppData\Local\Path of Exile 2\ShaderCacheGMNX.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShaderCacheAGC at C:\Users\Yoan\AppData\Local\Path of Exile 2\ShaderCacheAGC.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShaderCacheVulkan at C:\Users\Yoan\AppData\Local\Path of Exile 2\ShaderCacheVulkan.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShaderCacheMetal at C:\Users\Yoan\AppData\Local\Path of Exile 2\ShaderCacheMetal.tmp
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache Minimap at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\Minimap
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache DailyDealCache at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\DailyDealCache
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache MOTDCache at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\MOTDCache
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache Countdown at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\Countdown
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShopImages at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\ShopImages
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache PaymentPackage at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\PaymentPackage
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache SupporterPackSet at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\SupporterPackSet
+2026/12/20 00:57:41 1243765 b394a2db [INFO Client 3468] [ENGINE] Wiping cache VideoCache at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\VideoCache
+2026/12/20 00:57:41 1243781 b394a2db [INFO Client 3468] [ENGINE] Wiping cache Pipelines at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\Pipelines
+2026/12/20 00:57:41 1243781 b394a2db [INFO Client 3468] [ENGINE] Wiping cache Shaders at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\Shaders
+2026/12/20 00:57:41 1243781 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShaderCacheNull at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\ShaderCacheNull
+2026/12/20 00:57:41 1243781 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShaderCacheD3D11 at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\ShaderCacheD3D11
+2026/12/20 00:57:41 1243781 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShaderCacheD3D12 at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\ShaderCacheD3D12
+2026/12/20 00:57:41 1243781 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShaderCacheD3D12_X at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\ShaderCacheD3D12_X
+2026/12/20 00:57:41 1243781 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShaderCacheD3D12_XS at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\ShaderCacheD3D12_XS
+2026/12/20 00:57:41 1243781 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShaderCacheGMNX at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\ShaderCacheGMNX
+2026/12/20 00:57:41 1243781 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShaderCacheAGC at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\ShaderCacheAGC
+2026/12/20 00:57:41 1243781 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShaderCacheVulkan at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\ShaderCacheVulkan
+2026/12/20 00:57:41 1243781 b394a2db [INFO Client 3468] [ENGINE] Wiping cache ShaderCacheMetal at C:\Users\Yoan\AppData\Roaming\Path of Exile 2\ShaderCacheMetal
+2026/12/20 00:57:41 1243781 33787116 [INFO Client 3468] [ENTITY2] LMDB Cache: ON
+2026/12/20 00:57:41 1243781 9e9f818 [INFO Client 3468] [LMDB] Database 'Pipelines' Size = 4.0 KB MaxSize = 100.00 GB Readers = 0 / 126
+2026/12/20 00:57:41 1243781 b335e1a4 [INFO Client 3468] [RENDER] Render: ON
+2026/12/20 00:57:41 1243781 b335e1a1 [INFO Client 3468] [RENDER] Emulate: OFF
+2026/12/20 00:57:41 1243781 b335e1a2 [INFO Client 3468] [RENDER] Tight: ON
+2026/12/20 00:57:41 1243781 b335e102 [INFO Client 3468] [RENDER] Consolidate: OFF
+2026/12/20 00:57:41 1243781 b335e101 [INFO Client 3468] [RENDER] Validate Bindings: OFF
+2026/12/20 00:57:41 1243781 b335e104 [INFO Client 3468] [RENDER] Single Buffered: OFF
+2026/12/20 00:57:41 1243781 b335e10b [INFO Client 3468] [RENDER] Device Recovery: ON
+2026/12/20 00:57:41 1243781 b335e161 [INFO Client 3468] [RENDER] Resource Manager: OFF
+2026/12/20 00:57:41 1243781 b335e16a [INFO Client 3468] [RENDER] Disable Transfer Queue: OFF
+2026/12/20 00:57:41 1243781 b335d487 [INFO Client 3468] [RENDER] Async: ON
+2026/12/20 00:57:41 1243781 b335d4a2 [INFO Client 3468] [RENDER] Budget: ON
+2026/12/20 00:57:41 1243781 b335d4a8 [INFO Client 3468] [RENDER] Wait: ON
+2026/12/20 00:57:41 1243781 b335d4c7 [INFO Client 3468] [RENDER] Skip: ON
+2026/12/20 00:57:41 1243781 b335d4e2 [INFO Client 3468] [RENDER] Throttling: ON
+2026/12/20 00:57:41 1243796 40323834 [INFO Client 3468] [SHADER] Packed Only: OFF
+2026/12/20 00:57:41 1243796 4032383b [INFO Client 3468] [SHADER] Force Compile: OFF
+2026/12/20 00:57:41 1243796 40326f18 [INFO Client 3468] [SHADER] LMDB Cache: ON
+2026/12/20 00:57:41 1243796 9e9f818 [INFO Client 3468] [LMDB] Database 'Shaders' Size = 62.4 MB MaxSize = 100.00 GB Readers = 0 / 126
+2026/12/20 00:57:41 1243796 dd2a2878 [INFO Client 3468] [TEXTURE] Streaming: ON
+2026/12/20 00:57:41 1243796 dd2a2919 [INFO Client 3468] [TEXTURE] Budget: ON
+2026/12/20 00:57:41 1243796 dd2a293c [INFO Client 3468] [TEXTURE] Throw: OFF
+2026/12/20 00:57:41 1243796 dd2a2936 [INFO Client 3468] [TEXTURE] Upload: ON
+2026/12/20 00:57:41 1243796 dd2a28f8 [INFO Client 3468] [TEXTURE] Active Always Fits: ON
+2026/12/20 00:57:41 1243796 dd2a2792 [INFO Client 3468] [TEXTURE] Only keep active: OFF
+2026/12/20 00:57:41 1243796 9a8a0fea [INFO Client 3468] [MESH] Tight Buffers: ON
+2026/12/20 00:57:41 1243796 9a8a0f80 [INFO Client 3468] [MESH] Small Caches: OFF
+2026/12/20 00:57:41 1243796 9a8a0f87 [INFO Client 3468] [MESH] Emulate: OFF
+2026/12/20 00:57:41 1243796 9a8a0fe7 [INFO Client 3468] [MESH] Dynamic Bucket count: 16
+2026/12/20 00:57:41 1243796 9a8a1026 [INFO Client 3468] [MESH] Throw: OFF
+2026/12/20 00:57:41 1243828 d86b4b0e [INFO Client 3468] [TRAILS] Immutable: ON
+2026/12/20 00:57:41 1243828 d86b4b24 [INFO Client 3468] [TRAILS] Debug: OFF
+2026/12/20 00:57:41 1243828 6689d10f [INFO Client 3468] [MAT] Tight: ON
+2026/12/20 00:57:41 1243828 6689d124 [INFO Client 3468] [MAT] Ingore Temp: ON
+2026/12/20 00:57:41 1243828 6689d121 [INFO Client 3468] [MAT] Enable Validation: OFF
+2026/12/20 00:57:41 1243828 6689d122 [INFO Client 3468] [MAT] Enable Throw: OFF
+2026/12/20 00:57:41 1243906 6689d043 [INFO Client 3468] [MAT] Mat table size: 355920.  120180 graph combinations have inlined parameters.  2220060 parameters are inlined.
+2026/12/20 00:57:41 1243906 b18f0f54 [INFO Client 3468] [MAT] Dynamic Bucket count: 8
+2026/12/20 00:57:41 1243906 6689d0c3 [INFO Client 3468] [MAT] Async: ON
+2026/12/20 00:57:41 1243906 6689d1e8 [INFO Client 3468] [MAT] Wait: ON
+2026/12/20 00:57:41 1243906 80841d82 [INFO Client 3468] [GRAPH] Ignore Temp: ON
+2026/12/20 00:57:41 1243906 80841de6 [INFO Client 3468] [GRAPH] Inline Uniforms: ON
+2026/12/20 00:57:41 1243906 80841de5 [INFO Client 3468] [GRAPH] Enable Throw: OFF
+2026/12/20 00:57:41 1243906 f2559bd7 [INFO Client 3468] [VIDEO] Enable: ON
+2026/12/20 00:57:41 1244015 ae8fe941 [INFO Client 3468] [PARTICLE] Immutable: ON
+2026/12/20 00:57:41 1244015 ae8fe944 [INFO Client 3468] [PARTICLE] Debug: OFF
+2026/12/20 00:57:41 1244015 ae8fe947 [INFO Client 3468] [PARTICLE] Keep Persistent: ON
+2026/12/20 00:57:41 1244031 36ec5eb9 [INFO Client 3468] Enumerated adapter: NVIDIA GeForce RTX 3060 Ti
+2026/12/20 00:57:41 1244203 36ec7079 [INFO Client 3468] Enumerated device for adapter: NVIDIA GeForce RTX 3060 Ti. Selected feature level: 49408. Max feature level: 49408
+2026/12/20 00:57:41 1244203 36ec7815 [INFO Client 3468] Enumerated output for adapter NVIDIA GeForce RTX 3060 Ti of \\.\DISPLAY1
+2026/12/20 00:57:41 1244203 36ec7815 [INFO Client 3468] Enumerated output for adapter NVIDIA GeForce RTX 3060 Ti of \\.\DISPLAY2
+2026/12/20 00:57:41 1244203 36ec5eb9 [INFO Client 3468] Enumerated adapter: Microsoft Basic Render Driver
+2026/12/20 00:57:41 1244203 36ec7079 [INFO Client 3468] Enumerated device for adapter: Microsoft Basic Render Driver. Selected feature level: 49408. Max feature level: 49408
+2026/12/20 00:57:41 1244218 36ec5eb9 [INFO Client 3468] Enumerated adapter: NVIDIA GeForce RTX 3060 Ti
+2026/12/20 00:57:41 1244265 19b7f0d4 [INFO Client 3468] [SOUND] Audio: ON
+2026/12/20 00:57:41 1244265 19b7f0d5 [INFO Client 3468] [SOUND] LiveUpdate: OFF
+2026/12/20 00:57:41 1244296 529585aa [INFO Client 3468] [SOUND] Channel count = 128 (asked for 128)
+2026/12/20 00:57:41 1244296 529585ab [INFO Client 3468] [SOUND] Source count = 512
+2026/12/20 00:57:41 1244343 36ec7079 [INFO Client 3468] Enumerated device for adapter: NVIDIA GeForce RTX 3060 Ti. Selected feature level: 49408. Max feature level: 49408
+2026/12/20 00:57:41 1244359 52882439 [DEBUG Client 3468] [WINDOW] Dpi Scale = 1
+2026/12/20 00:57:41 1244359 190bb253 [INFO Client 3468] [RENDER] Driver Version: 32.0.16.2114
+2026/12/20 00:57:41 1244359 190bb27b [INFO Client 3468] [RENDER] Hardware-accelerated GPU scheduling: Enabled
+2026/12/20 00:57:41 1244359 190bb27f [INFO Client 3468] [ENGINE] Windows Version: Windows 10 Build 19045
+2026/12/20 00:57:41 1244359 190bb1d6 [INFO Client 3468] [ENGINE] OS: Windows 10 Build 19045
+2026/12/20 00:57:41 1244359 3a82128a [INFO Client 3468] [ENGINE] Use Safe Graph: OFF
+2026/12/20 00:57:41 1244359 1dc4a51c [DEBUG Client 3468] Selected XInput.dll is xinput1_4.dll
+2026/12/20 00:57:41 1244359 bdfe0bdf [INFO Client 3468] [STARTUP] Registration in 0.600562 seconds
+2026/12/20 00:57:41 1244375 52958d24 [INFO Client 3468] [SOUND] Fmod Init success ( version 0x20311 )
+2026/12/20 00:57:41 1244468 529595ef [INFO Client 3468] [SOUND] Changing to device "Haut-parleurs (Logitech PRO X Gaming Headset)"
+2026/12/20 00:57:41 1244468 b394b3bb [INFO Client 3468] [ENGINE] Ready
+2026/12/20 00:57:41 1244515 bdfe0c38 [INFO Client 3468] [STARTUP] Game Start
+2026/12/20 00:57:41 1244515 4915b749 [CRIT Client 3468] Failed to preload UI assets, UI::Core is not initialised yet.
+2026/12/20 00:57:41 1244546 262812cd [INFO Client 3468] [ENGINE] Found pipeline cache file: C:/Users/Yoan/AppData/Local/NVIDIA/DXCache/0002a9db526d3102.nvph (828.0 MB / 1.00 GB = 80.9%)
+2026/12/20 00:57:41 1244546 262812cd [INFO Client 3468] [ENGINE] Found pipeline cache file: C:/Users/Yoan/AppData/Local/NVIDIA/DXCache/1c68a9db526d3102.nvph (1.89 GB / 2.00 GB = 94.4%)
+2026/12/20 00:57:41 1244546 bdfe0c38 [INFO Client 3468] [STARTUP] Device Start
+2026/12/20 00:57:41 1244546 b335c465 [INFO Client 3468] [RENDER] Starting device
+2026/12/20 00:57:41 1244546 62857b1d [INFO Client 3468] [RENDER] Starting device: DirectX12
+2026/12/20 00:57:41 1244546 bdfe0c38 [INFO Client 3468] [STREAMLINE] Init Start
+2026/12/20 00:57:43 1245812 d7c7385f [WARN Client 3468] Steam stat ActivateLegionMonolith has a Steam ID but has not been published to Steam
+2026/12/20 00:57:43 1245812 d7c7385f [WARN Client 3468] Steam stat KillActBoss has a Steam ID but has not been published to Steam
+2026/12/20 00:57:43 1245812 d7c7385f [WARN Client 3468] Steam stat CompleteYellowOrRedMap has a Steam ID but has not been published to Steam
+2026/12/20 00:57:43 1245812 d7c7385f [WARN Client 3468] Steam stat KillElder has a Steam ID but has not been published to Steam
+2026/12/20 00:57:43 1246125 bdfe0bdf [INFO Client 3468] [STARTUP] Game in 1.6173 seconds
+2026/12/20 00:57:46 1248609 d80b114f [INFO Client 3468] [EShopResource] Attempting to request shop data
+2026/12/20 00:57:46 1248875 d80b15a4 [DEBUG Client 3468] [EShopResource] Loaded cached shop data from disk
+2026/12/20 00:57:46 1249250 d80b4c2e [DEBUG Client 3468] [EShopResource] Cached retrieved shop data to disk
+2026/12/20 00:57:47 1250265 bdfe0bdf [INFO Client 3468] [STREAMLINE] Init in 5.72609 seconds
+2026/12/20 00:57:47 1250265 cb0f8f7a [INFO Client 3468] [STREAMLINE] Initialized (Enabled)
+2026/12/20 00:57:47 1250296 e0a4bb74 [INFO Client 3468] [D3D12] Allow Tearing: true
+2026/12/20 00:57:47 1250500 e0a4d0bb [INFO Client 3468] [D3D12] Found matching adapter using LUID 000000D3AF1FE970 (NVIDIA GeForce RTX 3060 Ti - KG241Q S)
+2026/12/20 00:57:56 1258703 e0a4bb32 [DEBUG Client 3468] [D3D12] CreateDevice took 8203551 microseconds
+2026/12/20 00:57:58 1261140 e0a4bad9 [INFO Client 3468] [D3D12] Agility SDK Version = 619
+2026/12/20 00:57:58 1261140 e0a4affc [INFO Client 3468] [D3D12] GPU type: discrete (NVidia)
+2026/12/20 00:57:58 1261140 e0a4afdb [DEBUG Client 3468] [D3D12] VRAM shared = 7.95 GB dedicated = 7.84 GB
+2026/12/20 00:57:58 1261140 e0a4afda [INFO Client 3468] [D3D12] VRAM limit: 7.84 GB
+2026/12/20 00:57:58 1261140 e0a4ed71 [INFO Client 3468] [D3D12] Shader Model: D3D_SHADER_MODEL_6_6
+2026/12/20 00:57:58 1261140 e0a4e1fd [INFO Client 3468] [D3D12] Feature Level: 12.1
+2026/12/20 00:57:58 1261140 e0a4e1db [INFO Client 3468] [D3D12] ASD Available: false
+2026/12/20 00:57:58 1261140 e0a4e0f1 [INFO Client 3468] [D3D12] Good Driver Cache: false
+2026/12/20 00:57:58 1261140 e0a4e178 [INFO Client 3468] [D3D12] Wave Lane Count: 32
+2026/12/20 00:57:58 1261140 e0a4e15d [INFO Client 3468] [D3D12] Transfer Queue Timestamps: true
+2026/12/20 00:57:58 1261140 e0a4e11b [INFO Client 3468] [D3D12] VRS Supported: true (4x4)
+2026/12/20 00:57:58 1261140 f53eefcc [INFO Client 3468] [D3D12] Tight Alignment: true
+2026/12/20 00:57:58 1261265 cb0f9772 [INFO Client 3468] [STREAMLINE][DLSS]: Loaded version 2.14.16 (NGX: 310.9.16)
+2026/12/20 00:57:58 1261265 cb0f9772 [INFO Client 3468] [STREAMLINE][Reflex]: Loaded version 2.14.16 (NGX: 0.0.0)
+2026/12/20 00:57:58 1261265 cb0f9772 [INFO Client 3468] [STREAMLINE][PCL]: Loaded version 2.14.16 (NGX: 0.0.0)
+2026/12/20 00:57:58 1261265 cb0f973c [INFO Client 3468] [STREAMLINE][NIS]: Loaded proxy version
+2026/12/20 00:57:58 1261265 cb0f973c [INFO Client 3468] [STREAMLINE][FSR]: Loaded proxy version
+2026/12/20 00:57:58 1261265 cb0f97fa [INFO Client 3468] [STREAMLINE][DLSS] Enabled: true
+2026/12/20 00:57:58 1261265 4436f54e [INFO Client 3468] [STREAMLINE][Reflex] Reflex Low Latency: ON
+2026/12/20 00:57:58 1261265 4436f54f [INFO Client 3468] [STREAMLINE][Reflex] Reflex Flash Indicator: ON
+2026/12/20 00:57:58 1261265 cb0f97fa [INFO Client 3468] [STREAMLINE][Reflex] Enabled: true
+2026/12/20 00:57:58 1261265 cb0f97fa [INFO Client 3468] [STREAMLINE][PCL] Enabled: true
+2026/12/20 00:57:58 1261265 cb0f97fa [INFO Client 3468] [STREAMLINE][NIS] Enabled: true
+2026/12/20 00:57:58 1261265 cb0f97fb [INFO Client 3468] [STREAMLINE][FSR] Enabled: true
+2026/12/20 00:57:58 1261281 50ae5ce [INFO Client 3468] [STREAMLINE][FSR4]: Loaded version 3.1.6
+2026/12/20 00:57:58 1261281 cb0f97fb [INFO Client 3468] [STREAMLINE][FSR4] Enabled: true
+2026/12/20 00:57:58 1261359 da2b9991 [INFO Client 3468] [STREAMLINE][XeSS]: Loaded version 2.0.2 (XeFX: 0.0.0)
+2026/12/20 00:57:58 1261359 cb0f97fb [INFO Client 3468] [STREAMLINE][XeSS] Enabled: true
+2026/12/20 00:57:58 1261406 5e5849f5 [INFO Client 3468] [STREAMLINE][XeLL]: Loaded version 1.3.2
+2026/12/20 00:57:58 1261406 cb0f97fb [INFO Client 3468] [STREAMLINE][XeLL] Enabled: true
+2026/12/20 00:57:58 1261406 cb0f97fb [INFO Client 3468] [STREAMLINE][PSSR] Enabled: false
+2026/12/20 00:57:58 1261406 cb0f97fb [INFO Client 3468] [STREAMLINE][MetalFX] Enabled: false
+2026/12/20 00:57:58 1261406 55e61d78 [INFO Client 3468] [D3D12] Buffer Count = 2
+2026/12/20 00:57:58 1261406 55e62196 [DEBUG Client 3468] [D3D12] ResizeBuffers(1280, 720)
+2026/12/20 00:57:58 1261421 3a8201e2 [DEBUG Client 3468] [WINDOW] TriggerDeviceCreate
+2026/12/20 00:57:58 1261437 669b674d [INFO Client 3468] [EShop Request] Attempting to request site settings
+2026/12/20 00:57:58 1261437 3a8201ab [DEBUG Client 3468] [WINDOW] TriggerDeviceReset
+2026/12/20 00:57:58 1261437 55e62196 [DEBUG Client 3468] [D3D12] ResizeBuffers(1296, 759)
+2026/12/20 00:57:58 1261437 3a8201ab [DEBUG Client 3468] [WINDOW] TriggerDeviceReset
+2026/12/20 00:57:58 1261437 b335d0a9 [INFO Client 3468] [MEMORY] Used=2.11 GB, OsUsed=10.73 GB, Total=15.90 GB
+2026/12/20 00:57:58 1261437 55e62196 [DEBUG Client 3468] [D3D12] ResizeBuffers(1920, 1080)
+2026/12/20 00:57:58 1261453 3a8201ab [DEBUG Client 3468] [WINDOW] TriggerDeviceReset
+2026/12/20 00:57:58 1261453 bdfe0bdf [INFO Client 3468] [STARTUP] Device in 16.9048 seconds
+2026/12/20 00:57:58 1261453 bdfe0c38 [INFO Client 3468] [STARTUP] None Start
+2026/12/20 00:57:58 1261453 bdfe0bdf [INFO Client 3468] [STARTUP] None in 1.2e-05 seconds
+2026/12/20 00:57:58 1261453 bdfe0c38 [INFO Client 3468] [STARTUP] Loading Start
+2026/12/20 00:57:58 1261468 bdfe0bdf [INFO Client 3468] [STARTUP] Loading in 0.016175 seconds
+2026/12/20 00:57:58 1261468 775ae813 [INFO Client 3468] [SCENE] Set Source [(unknown)]
+2026/12/20 00:57:59 1262265 6285b0d9 [DEBUG Client 3468] [RENDER] ResizeWindow
+2026/12/20 00:57:59 1262453 55e62196 [DEBUG Client 3468] [D3D12] ResizeBuffers(1920, 1080)
+2026/12/20 00:57:59 1262453 3a8201ab [DEBUG Client 3468] [WINDOW] TriggerDeviceReset
+2026/12/20 00:57:59 1262453 6285b0b9 [DEBUG Client 3468] [RENDER] RestartSwapChain
+2026/12/20 00:57:59 1262453 36ec5eb9 [INFO Client 3468] Enumerated adapter: NVIDIA GeForce RTX 3060 Ti
+2026/12/20 00:57:59 1262453 36ec7079 [INFO Client 3468] Enumerated device for adapter: NVIDIA GeForce RTX 3060 Ti. Selected feature level: 49408. Max feature level: 49408
+2026/12/20 00:57:59 1262453 36ec7815 [INFO Client 3468] Enumerated output for adapter NVIDIA GeForce RTX 3060 Ti of \\.\DISPLAY1
+2026/12/20 00:57:59 1262453 36ec7815 [INFO Client 3468] Enumerated output for adapter NVIDIA GeForce RTX 3060 Ti of \\.\DISPLAY2
+2026/12/20 00:57:59 1262453 36ec5eb9 [INFO Client 3468] Enumerated adapter: Microsoft Basic Render Driver
+2026/12/20 00:57:59 1262453 36ec7079 [INFO Client 3468] Enumerated device for adapter: Microsoft Basic Render Driver. Selected feature level: 49408. Max feature level: 49408
+2026/12/20 00:57:59 1262453 36ec5eb9 [INFO Client 3468] Enumerated adapter: NVIDIA GeForce RTX 3060 Ti
+2026/12/20 00:57:59 1262468 36ec7079 [INFO Client 3468] Enumerated device for adapter: NVIDIA GeForce RTX 3060 Ti. Selected feature level: 49408. Max feature level: 49408
+2026/12/20 00:57:59 1262484 55e62196 [DEBUG Client 3468] [D3D12] ResizeBuffers(1280, 720)
+2026/12/20 00:57:59 1262484 55e62196 [DEBUG Client 3468] [D3D12] ResizeBuffers(1920, 1080)
+2026/12/20 00:57:59 1262500 3a8201ab [DEBUG Client 3468] [WINDOW] TriggerDeviceReset
+2026/12/20 00:58:05 1267828 64a60fe6 [WARN Client 3468] Failed to create effect graph node (ID: 1428025895). Node type does not exist
+2026/12/20 00:58:05 1267828 35d98df9 [WARN Client 3468] Failed to create effect graph node "VertexFlipBookOffset" in graph "Metadata/Effects/Graphs/General/FlipbookOld.fxgraph"
+2026/12/20 00:59:27 1350125 4f3e486a [INFO Client 3468] Async connecting to par.login.pathofexile2.com:21272
+2026/12/20 00:59:27 1350203 4f3e48c6 [INFO Client 3468] Connected to par.login.pathofexile2.com in 31ms.
+2026/12/20 00:59:28 1351078 a6a8a43e [CRIT Client 3468] [Art/Models/NPC/MarakethGuards/rig.ast] Bone: phys_skinned_tassel_jntBnd_1 has no vertex influences
+2026/12/20 00:59:28 1351078 a6a8a43e [CRIT Client 3468] [Art/Models/NPC/MarakethGuards/rig.ast] Bone: phys_skinned_tassel_jntBnd_2 has no vertex influences
+2026/12/20 00:59:28 1351078 a6a8a43e [CRIT Client 3468] [Art/Models/NPC/MarakethGuards/rig.ast] Bone: phys_skinned_tassel_jntBnd_3 has no vertex influences
+2026/12/20 00:59:28 1351078 a6a8a43e [CRIT Client 3468] [Art/Models/NPC/MarakethGuards/rig.ast] Bone: phys_skinned_tassel_jntBnd_4 has no vertex influences
+2026/12/20 00:59:28 1351140 a6a8a43e [CRIT Client 3468] [Art/Models/NPC/MarakethGuards/rig.ast] Bone: phys_skinned_tassel_jntBnd_1 has no vertex influences
+2026/12/20 00:59:28 1351140 a6a8a43e [CRIT Client 3468] [Art/Models/NPC/MarakethGuards/rig.ast] Bone: phys_skinned_tassel_jntBnd_2 has no vertex influences
+2026/12/20 00:59:28 1351140 a6a8a43e [CRIT Client 3468] [Art/Models/NPC/MarakethGuards/rig.ast] Bone: phys_skinned_tassel_jntBnd_3 has no vertex influences
+2026/12/20 00:59:28 1351140 a6a8a43e [CRIT Client 3468] [Art/Models/NPC/MarakethGuards/rig.ast] Bone: phys_skinned_tassel_jntBnd_4 has no vertex influences
+2026/12/20 00:59:31 1353875 775ae813 [INFO Client 3468] [SCENE] Set Source [(null)]
+2026/12/20 00:59:31 1353921 2d913a95 [DEBUG Client 3468] Got Instance Details from login server
+2026/12/20 00:59:31 1353953 91c6ce0 [INFO Client 3468] Connecting to instance server at 146.247.75.122:21360 
+2026/12/20 00:59:31 1354000 91c4ec5 [DEBUG Client 3468] Connect time to instance server was 31ms
+2026/12/20 00:59:31 1354046 2caa2338 [DEBUG Client 3468] Client-Safe Instance ID = 2731780466
+2026/12/20 00:59:31 1354062 2caa05ff [DEBUG Client 3468] Generating level 23 area "G2_5_1" with seed 3899123874
+2026/12/20 00:59:31 1354328 78f6ffe5 [WARN Client 3468] Atlas input suspension DISABLED
+2026/12/20 00:59:31 1354328 78f6ffe5 [WARN Client 3468] Atlas input suspension DISABLED
+2026/12/20 00:59:31 1354437 8fba8ee7 [DEBUG Client 3468] [EShop CallForAction] Load starts at 1354461
+2026/12/20 00:59:31 1354437 8fba8f25 [DEBUG Client 3468] [EShop CallForAction] Load ends at 1354462
+2026/12/20 00:59:32 1354671 d7c7385f [WARN Client 3468] Steam stat ActivateLegionMonolith has a Steam ID but has not been published to Steam
+2026/12/20 00:59:32 1354671 d7c7385f [WARN Client 3468] Steam stat KillActBoss has a Steam ID but has not been published to Steam
+2026/12/20 00:59:32 1354671 d7c7385f [WARN Client 3468] Steam stat CompleteYellowOrRedMap has a Steam ID but has not been published to Steam
+2026/12/20 00:59:32 1354671 d7c7385f [WARN Client 3468] Steam stat KillElder has a Steam ID but has not been published to Steam
+2026/12/20 00:59:32 1354906 f0c29e1e [INFO Client 3468] Tile hash: 4143256611
+2026/12/20 00:59:32 1354906 f0c29e36 [INFO Client 3468] Doodad hash: 3857715420
+2026/12/20 00:59:32 1354937 775ae813 [INFO Client 3468] [SCENE] Set Source [Terres ravagées des Mastodontes]
+2026/12/20 00:59:32 1355015 df113228 [WARN Client 3468] ConquerorsBattleWindow input suspension DISABLED
+2026/12/20 00:59:32 1355218 1a6203e5 [DEBUG Client 3468] InstanceClientSetSelfPartyInvitationSecurityCode = 0
+2026/12/20 00:59:33 1356218 52885197 [INFO Client 3468] [WINDOW] Lost focus
+2026/12/20 00:59:36 1359031 bcc075a5 [INFO Client 3468] [DXC] Successfully loaded "dxcompiler.dll"
+2026/12/20 00:59:40 1363500 4cba6a99 [INFO Client 3468] [LOADING SCREEN] (Terres ravagées des Mastodontes) Duration = 9.54857 seconds
+2026/12/20 01:00:05 1387796 528852dd [INFO Client 3468] [WINDOW] Gained focus
+2026/12/20 01:00:09 1391890 52885197 [INFO Client 3468] [WINDOW] Lost focus
+2026/12/20 01:00:16 1398843 528852dd [INFO Client 3468] [WINDOW] Gained focus
+2026/12/20 01:00:18 1401093 52885197 [INFO Client 3468] [WINDOW] Lost focus
+2026/12/20 01:00:29 1412281 528852dd [INFO Client 3468] [WINDOW] Gained focus
+2026/12/20 01:00:32 1414859 52885197 [INFO Client 3468] [WINDOW] Lost focus
+2026/12/20 01:00:37 1419968 528852dd [INFO Client 3468] [WINDOW] Gained focus
+2026/12/20 01:00:38 1421515 52885197 [INFO Client 3468] [WINDOW] Lost focus
+2026/12/20 01:00:42 1425500 528852dd [INFO Client 3468] [WINDOW] Gained focus
+2026/12/20 01:00:46 1428687 52885197 [INFO Client 3468] [WINDOW] Lost focus
+2026/12/20 01:00:50 1433015 528852dd [INFO Client 3468] [WINDOW] Gained focus
+2026/12/20 01:00:51 1433796 52885197 [INFO Client 3468] [WINDOW] Lost focus
+2026/12/20 01:00:51 1433906 528852dd [INFO Client 3468] [WINDOW] Gained focus
+2026/12/20 01:00:51 1434171 52885197 [INFO Client 3468] [WINDOW] Lost focus
+2026/12/20 01:00:54 1437406 528852dd [INFO Client 3468] [WINDOW] Gained focus
+2026/12/20 01:00:57 1439609 775ae813 [INFO Client 3468] [SCENE] Set Source [Acte 2]
+2026/12/20 01:00:59 1441906 775ae813 [INFO Client 3468] [SCENE] Set Source [Acte 1]
+2026/12/20 01:01:02 1444671 2d913a95 [DEBUG Client 3468] Got Instance Details from login server
+2026/12/20 01:01:02 1444703 91c6ce0 [INFO Client 3468] Connecting to instance server at 146.247.75.117:21360 
+2026/12/20 01:01:02 1444765 91c4ec5 [DEBUG Client 3468] Connect time to instance server was 31ms
+2026/12/20 01:01:02 1444796 2caa2338 [DEBUG Client 3468] Client-Safe Instance ID = 1042292852
+2026/12/20 01:01:02 1444796 2caa05ff [DEBUG Client 3468] Generating level 2 area "G1_2" with seed 2234982735
+2026/12/20 01:01:03 1445671 f0c29e1e [INFO Client 3468] Tile hash: 4019296987
+2026/12/20 01:01:03 1445671 f0c29e36 [INFO Client 3468] Doodad hash: 3782413896
+2026/12/20 01:01:03 1445687 775ae813 [INFO Client 3468] [SCENE] Set Source [(null)]
+2026/12/20 01:01:03 1445687 775ae813 [INFO Client 3468] [SCENE] Set Source [La Clairière]
+2026/12/20 01:01:03 1445906 1a6203e5 [DEBUG Client 3468] InstanceClientSetSelfPartyInvitationSecurityCode = 0
+2026/12/20 01:01:03 1445953 78f6ffe5 [WARN Client 3468] Atlas input suspension DISABLED
+2026/12/20 01:01:04 1447156 4cba6a99 [INFO Client 3468] [LOADING SCREEN] (La Clairière) Duration = 2.45614 seconds
+2026/12/20 01:01:08 1451515 775ae813 [INFO Client 3468] [SCENE] Set Source [Acte 1]
+2026/12/20 01:01:11 1454015 2d913a95 [DEBUG Client 3468] Got Instance Details from login server
+2026/12/20 01:01:11 1454015 91c6ce0 [INFO Client 3468] Connecting to instance server at 170.23.140.68:21360 
+2026/12/20 01:01:11 1454062 91c4ec5 [DEBUG Client 3468] Connect time to instance server was 47ms
+2026/12/20 01:01:11 1454125 2caa2338 [DEBUG Client 3468] Client-Safe Instance ID = 2320037538
+2026/12/20 01:01:11 1454125 2caa05ff [DEBUG Client 3468] Generating level 5 area "G1_5" with seed 2931984032
+2026/12/20 01:01:12 1454921 f0c29e1e [INFO Client 3468] Tile hash: 3122159673
+2026/12/20 01:01:12 1454921 f0c29e36 [INFO Client 3468] Doodad hash: 1249958334
+2026/12/20 01:01:12 1454921 775ae813 [INFO Client 3468] [SCENE] Set Source [(null)]
+2026/12/20 01:01:12 1454921 775ae813 [INFO Client 3468] [SCENE] Set Source [La Vallée rouge]
+2026/12/20 01:01:12 1455171 1a6203e5 [DEBUG Client 3468] InstanceClientSetSelfPartyInvitationSecurityCode = 0
+2026/12/20 01:01:12 1455234 78f6ffe5 [WARN Client 3468] Atlas input suspension DISABLED
+2026/12/20 01:01:14 1457468 4cba6a99 [INFO Client 3468] [LOADING SCREEN] (La Vallée rouge) Duration = 3.44424 seconds
+2026/12/20 01:01:20 1462828 775ae813 [INFO Client 3468] [SCENE] Set Source [Acte 1]
+2026/12/20 01:01:23 1466218 2d913a95 [DEBUG Client 3468] Got Instance Details from login server
+2026/12/20 01:01:23 1466218 91c6ce0 [INFO Client 3468] Connecting to instance server at 69.57.144.247:21360 
+2026/12/20 01:01:23 1466281 91c4ec5 [DEBUG Client 3468] Connect time to instance server was 31ms
+2026/12/20 01:01:23 1466328 2caa2338 [DEBUG Client 3468] Client-Safe Instance ID = 1385032780
+2026/12/20 01:01:23 1466328 2caa05ff [DEBUG Client 3468] Generating level 10 area "G1_11" with seed 3566831856
+2026/12/20 01:01:24 1467500 f0c29e1e [INFO Client 3468] Tile hash: 1694758813
+2026/12/20 01:01:24 1467500 f0c29e36 [INFO Client 3468] Doodad hash: 93223089
+2026/12/20 01:01:24 1467531 775ae813 [INFO Client 3468] [SCENE] Set Source [(null)]
+2026/12/20 01:01:24 1467531 775ae813 [INFO Client 3468] [SCENE] Set Source [Terrains de chasse]
+2026/12/20 01:01:25 1467875 1a6203e5 [DEBUG Client 3468] InstanceClientSetSelfPartyInvitationSecurityCode = 0
+2026/12/20 01:01:25 1467937 78f6ffe5 [WARN Client 3468] Atlas input suspension DISABLED
+2026/12/20 01:01:30 1473000 4cba6a99 [INFO Client 3468] [LOADING SCREEN] (Terrains de chasse) Duration = 6.77035 seconds
+2026/12/20 01:01:31 1473906 3ef23181 [INFO Client 3468] $MMOaxcUKDW: 🆆TS 🅾rbe 🅳'alchimie - 🅴n 🅶ros,▶▶➤➤➜➜ 🅼🅼🅾🅴🅇🅿,🅲🅾🅼,⬅⬅
+2026/12/20 01:01:32 1475312 78f6ffe5 [WARN Client 3468] Atlas input suspension DISABLED
+2026/12/20 01:01:33 1476328 78f6ffe5 [WARN Client 3468] Atlas input suspension DISABLED
+2026/12/20 01:01:34 1477265 78f6ffe5 [WARN Client 3468] Atlas input suspension DISABLED
+2026/12/20 01:01:38 1481156 64a60fe6 [WARN Client 3468] Failed to create effect graph node (ID: 1428025895). Node type does not exist
+2026/12/20 01:01:38 1481156 35d98df9 [WARN Client 3468] Failed to create effect graph node "VertexFlipBookOffset" in graph "Metadata/Effects/Graphs/General/FlipbookOld.fxgraph"
+2026/12/20 01:01:43 1485625 52885197 [INFO Client 3468] [WINDOW] Lost focus
